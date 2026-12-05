@@ -1,0 +1,9 @@
+[submodule "program"]
+	path = program
+	url = https://github.com/sixslime/uni.aeld-final-project.program.git
+[submodule "yocto"]
+	path = yocto
+	url = https://github.com/sixslime/uni.aeld-final-project.yocto.git
+[submodule "keyd"]
+	path = keyd
+	url = https://github.com/rvaiya/keyd.git
