@@ -7,3 +7,6 @@
 [submodule "external/keyd"]
 	path = external/keyd
 	url = https://github.com/rvaiya/keyd.git
+[submodule "wiki"]
+	path = wiki
+	url = https://github.com/sixslime/uni.aeld-final-project.wiki.git
