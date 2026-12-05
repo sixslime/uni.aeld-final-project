@@ -4,6 +4,6 @@
 [submodule "yocto"]
 	path = yocto
 	url = https://github.com/sixslime/uni.aeld-final-project.yocto.git
-[submodule "keyd"]
-	path = keyd
+[submodule "external/keyd"]
+	path = external/keyd
 	url = https://github.com/rvaiya/keyd.git
